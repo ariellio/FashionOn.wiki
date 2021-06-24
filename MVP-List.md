@@ -1,6 +1,6 @@
 FashionOn is an Amazon clone focusing on shopping online where users can search for products, add items to their cart, review items, and choose what to purchase.
 
-1. # **Hosting on Heroku**
+1. ## **Hosting on Heroku**
 
 2. # **Account Creation, Account Login, Guest Login**
    * Users can create account, login to existing account, and logout of existing account

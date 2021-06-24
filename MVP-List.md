@@ -1,1 +1,1 @@
-Welcome to the FashionOn wiki!
+FashionOn is an Amazon clone focusing on shopping online where users add items to their cart and choose what to purchase.

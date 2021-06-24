@@ -4,4 +4,4 @@ FashionOn is an Amazon clone focusing on shopping online where users add items t
 
 2. Account Creation, Account Login, Guest Login
    > Users can create account, login to existing account, and logout of existing account
-> Users can create account, login to existing account, and logout of existing account
+   > Users can create account, login to existing account, and logout of existing account

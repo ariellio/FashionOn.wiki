@@ -1,4 +1,4 @@
-FashionOn is an Amazon clone focusing on shopping online where users can search for products, add items to their cart, review items, and choose what to purchase.
+FashionOn is an Amazon clone focusing on shopping online where users can login, search for products, add products to their cart, and go to products pages where they can leave reviews/feedback on the product.
 
 1. ## **Hosting on Heroku**
 

@@ -27,3 +27,5 @@ FashionOn is an Amazon clone focusing on shopping online where users can login, 
 
 8. ## **Categories(1 day)**
    * Users can browse items by category
+
+9. ## **Production README**

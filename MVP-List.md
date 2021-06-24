@@ -21,4 +21,9 @@ FashionOn is an Amazon clone focusing on shopping online where users can login, 
 
 6. ## **Items Page (1 day)**
    * After searching for an item users can choose to go that items page and add to cart or leave a review
- 
+
+7. ## **Favorites(1 day)**
+   * Users can favorite items to save them
+
+8. ## **Categories(1 day)**
+   * Users can browse items by category

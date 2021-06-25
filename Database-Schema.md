@@ -26,6 +26,18 @@
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | body        | string    | not null                       |
-| creator_id  | integer   | not null, indexed, foreign key |
+| price       | integer   | not null, primary key          |
+| creator_id  | integer   | not null                       |
+| category    | string    | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+## Reviews
+| column name | date type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| author_id   | integer   | not null, indexed, foreign key |
+| item_id     | integer   | not null, indexed, foreign key |
+| rating      | integer   | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |

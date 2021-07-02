@@ -130,6 +130,7 @@ favorites: {
  reviews: 
   ui: {
     loading: true/false,
+    modal: open/close
   },
   errors: {
     login: ["Incorrect username/password combination"],

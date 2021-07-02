@@ -19,8 +19,9 @@
 * `POST /api/item/:id/favorites`
 * `GET /api/favorites/`
 * `DELETE /api/item/:id/favorites`
-### `category`
-* `GET /api/:category_id` - displays items in category
 ### `reviews`
 * `POST /api/item/:item_id/reviews` - create a review
 * `DELETE /api/item/:item_id/reviews` - delete a review
+* `EDIT /aapi/item/:item_id/:review_id/edit` - edits a review
+### `search`
+* `GET /api/items/search?` - search for items

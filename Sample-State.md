@@ -45,11 +45,45 @@
         category_id: 2
       }
     },
+ cartItems: {
+       71: {
+          id: 74,
+          user_id: 41,
+          item_id: 4
+       },
+       56: {
+          id: 44,
+          user_id: 21,
+          item_id: 8
+       },
+       36: {
+          id: 24,
+          user_id: 41,
+          item_id: 5
+       }
+     },
+favorites: {
+       71: {
+          id: 34,
+          user_id: 11,
+          item_id: 3
+       },
+       33: {
+          id: 14,
+          user_id: 91,
+          item_id: 6
+       },
+       23: {
+          id: 24,
+          user_id: 68,
+          item_id: 86
+       },
   reviews: {
        7: {
           id: 7,
           rating: 4,
-          body: "This is awesomely awesome"
+          Title: "Love This hoodie",
+          body: "Super comfy and warm. I even wear it when its 100 degrees"
           user_id: 3,
           item_id: 4,
           created_at: "09/04/2021"
@@ -57,15 +91,17 @@
       73: {
           id: 73,
           rating: 3,
-          body: "This is okayly awesome"
+          Title: "I've had better",
+          body: "This is okayyyy. Could be better. Could be worse. Its....okay"
           user_id: 8,
           item_id: 5,
           created_at: "01/04/2018"
        }
       38: {
           id: 38,
-          rating: 5,
-          body: "This is too good"
+          rating: 5, 
+          Title: "I'm content",
+          body: "I made a great purchase. Nothing left to say"
           user_id: 8,
           item_id: 43,
           created_at: "09/08/2017"

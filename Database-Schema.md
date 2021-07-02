@@ -42,6 +42,8 @@
 * An item belongs to a category
 
 ## Reviews
+| column name | date type | details                        |
+|-------------|-----------|--------------------------------|
 | item_id     | integer   | not null, indexed, foreign key |
 | Title       | string    | not null, indexed              |
 | Body        | text      | not null, indexed              |
@@ -54,12 +56,16 @@
 
 
 ## Photos
+| column name | date type | details                        |
+|-------------|-----------|--------------------------------|
 | url        | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
 
 ## Favorites
+| column name | date type | details                        |
+|-------------|-----------|--------------------------------|
 | item_id     | integer   | not null, indexed, foreign key |
 | user_id     | string    | not null, indexed              |
 | created_at  | datetime  | not null                       |

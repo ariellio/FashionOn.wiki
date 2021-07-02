@@ -9,15 +9,16 @@
 ***
 ## Routes:
 
-* `/`
+* `/Root`
+  * 
 * `/items/{searchInput}`
   * `SearchProduct`
 * `/login`
   * `SessionForm`
 * `/signup`
-  * `SessionForm`
-* `/feed`
-   * `ItemIndex`
+  * `SignUpForm`
+* `/search`
+  * `itemIndexItems`
 * `/users/:userId`
    * `UserInfo`
    * `ProfileComponent`
@@ -25,7 +26,9 @@
 * `/items/:itemId`
    * `ItemDetails`
    * `ItemIndex`
+   * `reviewFormComponent`
    * `ReviewIndex`
+      *`ReviewIndexItem`
 * `/reviews/:reviewId/edit`
    * `ReviewForm`
 * `/carts/:cartId`
